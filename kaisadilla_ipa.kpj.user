@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<KeymanDeveloperProjectUser>
+  <ViewState>
+    <tab>1</tab>
+    <showhelp>1</showhelp>
+    <path>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\kaisadilla_ipa.kpj</path>
+    <file ID="id_MRU0" Expanded="1"/>
+    <file ID="id_ad5e307dc4c5b7e234b03dd74f946cf3" Expanded="1"/>
+    <file ID="id_a9d9b84f5d11dc3352b61d078eabf0cb" Expanded="1"/>
+  </ViewState>
+  <FileStates>
+    <FileState>
+      <ID>id_ede98e4633e239f933cbfd1f4e1b766c</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\HISTORY.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_704c76310d44d918c44fed54364fbacf</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\kaisadilla_ipa.kpj</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_814a2df847cd853280da3d3991e6cf7f</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\kaisadilla_ipa.kpj.user</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_53e892b8b41cc4caece1cfd5ef21d6e7</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\LICENSE.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_0730bb7c2e8f9ea2438b52e419dd86c9</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\README.md</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_965221c7de32b5f22990888a4963f5b6</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.ico</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_b54164e8eb5e9e613b3b740d6339df05</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.keyman-touch-layout</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_ad5e307dc4c5b7e234b03dd74f946cf3</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.kmn</FullPath>
+      <IDEState>
+        <LayoutDisplay102Key>0</LayoutDisplay102Key>
+        <DebugDefaultFont>1</DebugDefaultFont>
+        <DebugFont>Consolas|-9|   |0</DebugFont>
+        <DisplayMapFont>Consolas|-9|   |0</DisplayMapFont>
+        <CodeFont>Consolas|-9|   |0</CodeFont>
+        <CharFont>Consolas|-9|   |0</CharFont>
+      </IDEState>
+      <Debug>True</Debug>
+    </FileState>
+    <FileState>
+      <ID>id_a9d9b84f5d11dc3352b61d078eabf0cb</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.kps</FullPath>
+      <IDEState>
+        <CodeFont>Consolas|-9|   |0</CodeFont>
+        <CharFont>Consolas|-9|   |0</CharFont>
+      </IDEState>
+    </FileState>
+    <FileState>
+      <ID>id_82bca5ba25c911df9d6dfd4662de4dd9</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.kvks</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_8da344c4cea6f467013357fe099006f5</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\readme.htm</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_356e5d149c1e539356d72698c1e401a6</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\welcome.htm</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_032d5ba23304523fd3f93c59059e7065</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\..\build\kaisadilla_ipa.kmx</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_36fb0a086b07f5a41a42a41ea72c5b8c</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\..\build\kaisadilla_ipa.js</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_28f3d8bea2256d2bb1a0ff9b17365417</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\..\build\kaisadilla_ipa.kvk</FullPath>
+    </FileState>
+    <FileState>
+      <ID>id_c296b5df3dc126e219e0173fcbc1baec</ID>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\..\LICENSE.md</FullPath>
+    </FileState>
+  </FileStates>
+  <MRU>
+    <File>
+      <ID>id_MRU0</ID>
+      <Filename>kaisadilla_ipa.kmn</Filename>
+      <FileType>.kmn</FileType>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.kmn</FullPath>
+    </File>
+    <File>
+      <ID>id_MRU1</ID>
+      <Filename>kaisadilla_ipa.kps</Filename>
+      <FileType>.kps</FileType>
+      <FullPath>E:\users\documents\Keyman Developer\Projects\kaisadilla_ipa\source\kaisadilla_ipa.kps</FullPath>
+    </File>
+  </MRU>
+</KeymanDeveloperProjectUser>

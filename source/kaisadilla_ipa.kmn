@@ -1,0 +1,561 @@
+﻿c kaisadilla_ipa generated from template at 2025-10-16 15:34:41
+c with name "IPA by Kaisadilla"
+
+store(&VERSION) '10.0'
+store(&NAME) 'IPA by Kaisadilla'
+store(&COPYRIGHT) '© Kaisadilla'
+store(&KEYBOARDVERSION) '1.0'
+store(&TARGETS) 'any'
+store(&BITMAP) 'kaisadilla_ipa.ico'
+store(&VISUALKEYBOARD) 'kaisadilla_ipa.kvks'
+store(&LAYOUTFILE) 'kaisadilla_ipa.keyman-touch-layout'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+c Key A
+
+store(cycle_a) "aæɒɑɐä"
+store(cycle_a_2) "æɒɑɐäa"
+
++ [K_A] > "a"
++ [SHIFT K_A] > "æ"
++ [RALT K_A] > "ɒ"
++ [SHIFT RALT K_A] > "ɐ"
+
+any(cycle_a_2) + [K_HYPHEN] > index(cycle_a, 1)
+any(cycle_a) + [K_EQUAL] > index(cycle_a_2, 1)
+any(cycle_a_2) + [K_oE2] > index(cycle_a, 1)
+any(cycle_a) + [SHIFT K_oE2] > index(cycle_a_2, 1)
+
+c Key B
+
+store(cycle_b) "bβʙ"
+store(cycle_b_2) "βʙb"
+
++ [K_B] > "b"
++ [SHIFT K_B] > "β"
++ [RALT K_B] > "ʙ"
+
+any(cycle_b_2) + [K_HYPHEN] > index(cycle_b, 1)
+any(cycle_b) + [K_EQUAL] > index(cycle_b_2, 1)
+any(cycle_b_2) + [K_oE2] > index(cycle_b, 1)
+any(cycle_b) + [SHIFT K_oE2] > index(cycle_b_2, 1)
+
+c Key C
+
+store(cycle_c) "cʧʦʨ"
+store(cycle_c_2) "ʧʦʨc"
+
++ [K_C] > "c"
++ [SHIFT K_C] > "ʧ"
++ [RALT K_C] > "ʦ"
++ [SHIFT RALT K_C] > "ʨ"
+
+any(cycle_c_2) + [K_HYPHEN] > index(cycle_c, 1)
+any(cycle_c) + [K_EQUAL] > index(cycle_c_2, 1)
+any(cycle_c_2) + [K_oE2] > index(cycle_c, 1)
+any(cycle_c) + [SHIFT K_oE2] > index(cycle_c_2, 1)
+
+c Key D
+
+store(cycle_d) "dðʤʣʥɖ"
+store(cycle_d_2) "ðʤʣʥɖd"
+
++ [K_D] > "d"
++ [SHIFT K_D] > "ð"
++ [RALT K_D] > "ʤ"
++ [SHIFT RALT K_D] > "ʣ"
+
+any(cycle_d_2) + [K_HYPHEN] > index(cycle_d, 1)
+any(cycle_d) + [K_EQUAL] > index(cycle_d_2, 1)
+any(cycle_d_2) + [K_oE2] > index(cycle_d, 1)
+any(cycle_d) + [SHIFT K_oE2] > index(cycle_d_2, 1)
+
+c Key E
+
+store(cycle_e) "eəɛɜɞ"
+store(cycle_e_2) "əɛɜɞe"
+
++ [K_E] > "e"
++ [SHIFT K_E] > "ə"
++ [RALT K_E] > "ɛ"
++ [SHIFT RALT K_E] > "ɜ"
+
+any(cycle_e_2) + [K_HYPHEN] > index(cycle_e, 1)
+any(cycle_e) + [K_EQUAL] > index(cycle_e_2, 1)
+any(cycle_e_2) + [K_oE2] > index(cycle_e, 1)
+any(cycle_e) + [SHIFT K_oE2] > index(cycle_e_2, 1)
+
+c Key F
+
+store(cycle_f) "fɸʩ𝼀"
+store(cycle_f_2) "ɸʩ𝼀f"
+
++ [K_F] > "f"
++ [SHIFT K_F] > "ɸ"
++ [RALT K_F] > "ʩ"
++ [SHIFT RALT K_F] > "𝼀"
+
+any(cycle_f_2) + [K_HYPHEN] > index(cycle_f, 1)
+any(cycle_f) + [K_EQUAL] > index(cycle_f_2, 1)
+any(cycle_f_2) + [K_oE2] > index(cycle_f, 1)
+any(cycle_f) + [SHIFT K_oE2] > index(cycle_f_2, 1)
+
+c Key G
+
+store(cycle_g) "gɣɢ𝼂"
+store(cycle_g_2) "ɣɢ𝼂g"
+
++ [K_G] > "g"
++ [SHIFT K_G] > "ɣ"
++ [RALT K_G] > "ɢ"
++ [SHIFT RALT K_G] > "𝼂"
+
+any(cycle_g_2) + [K_HYPHEN] > index(cycle_g, 1)
+any(cycle_g) + [K_EQUAL] > index(cycle_g_2, 1)
+any(cycle_g_2) + [K_oE2] > index(cycle_g, 1)
+any(cycle_g) + [SHIFT K_oE2] > index(cycle_g_2, 1)
+
+c Key H
+
+store(cycle_h) "hɦħɧʜ"
+store(cycle_h_2) "ɦħɧʜh"
+
++ [K_H] > "h"
++ [SHIFT K_H] > "ɦ"
++ [RALT K_H] > "ħ"
++ [SHIFT RALT K_H] > "ɧ"
+
+any(cycle_h_2) + [K_HYPHEN] > index(cycle_h, 1)
+any(cycle_h) + [K_EQUAL] > index(cycle_h_2, 1)
+any(cycle_h_2) + [K_oE2] > index(cycle_h, 1)
+any(cycle_h) + [SHIFT K_oE2] > index(cycle_h_2, 1)
+
+c Key I
+
+store(cycle_i) "iɪɤɨ"
+store(cycle_i_2) "ɪɤɨi"
+
++ [K_I] > "i"
++ [SHIFT K_I] > "ɪ"
++ [RALT K_I] > "ɤ"
++ [SHIFT RALT K_I] > "ɨ"
+
+any(cycle_i_2) + [K_HYPHEN] > index(cycle_i, 1)
+any(cycle_i) + [K_EQUAL] > index(cycle_i_2, 1)
+any(cycle_i_2) + [K_oE2] > index(cycle_i, 1)
+any(cycle_i) + [SHIFT K_oE2] > index(cycle_i_2, 1)
+
+c Key J
+
+store(cycle_j) "jʝɟ"
+store(cycle_j_2) "ʝɟj"
+
++ [K_J] > "j"
++ [SHIFT K_J] > "ʝ"
++ [RALT K_J] > "ɟ"
+
+any(cycle_j_2) + [K_HYPHEN] > index(cycle_j, 1)
+any(cycle_j) + [K_EQUAL] > index(cycle_j_2, 1)
+any(cycle_j_2) + [K_oE2] > index(cycle_j, 1)
+any(cycle_j) + [SHIFT K_oE2] > index(cycle_j_2, 1)
+
+c Key K
+
+store(cycle_k) "kʎʟ𝼆𝼄𝼃"
+store(cycle_k_2) "ʎʟ𝼆𝼄𝼃k"
+
++ [K_K] > "k"
++ [SHIFT K_K] > "ʎ"
++ [RALT K_K] > "ʟ"
++ [SHIFT RALT K_K] > "𝼆"
+
+any(cycle_k_2) + [K_HYPHEN] > index(cycle_k, 1)
+any(cycle_k) + [K_EQUAL] > index(cycle_k_2, 1)
+any(cycle_k_2) + [K_oE2] > index(cycle_k, 1)
+any(cycle_k) + [SHIFT K_oE2] > index(cycle_k_2, 1)
+
+c Key L
+
+store(cycle_l) "lɫɬɮɭꞎ𝼅"
+store(cycle_l_2) "ɫɬɮɭꞎ𝼅l"
+
++ [K_L] > "l"
++ [SHIFT K_L] > "ɫ"
++ [RALT K_L] > "ɬ"
++ [SHIFT RALT K_L] > "ɮ"
+
+any(cycle_l_2) + [K_HYPHEN] > index(cycle_l, 1)
+any(cycle_l) + [K_EQUAL] > index(cycle_l_2, 1)
+any(cycle_l_2) + [K_oE2] > index(cycle_l, 1)
+any(cycle_l) + [SHIFT K_oE2] > index(cycle_l_2, 1)
+
+c Key M
+
+store(cycle_m) "mɱ"
+store(cycle_m_2) "ɱm"
+
++ [K_M] > "m"
++ [SHIFT K_M] > "ɱ"
++ [RALT K_M] > "ɴ"
+
+any(cycle_m_2) + [K_HYPHEN] > index(cycle_m, 1)
+any(cycle_m) + [K_EQUAL] > index(cycle_m_2, 1)
+any(cycle_m_2) + [K_oE2] > index(cycle_m, 1)
+any(cycle_m) + [SHIFT K_oE2] > index(cycle_m_2, 1)
+
+c Key N
+
+store(cycle_n) "nŋɲɳɴ"
+store(cycle_n_2) "ŋɲɳɴn"
+
++ [K_N] > "n"
++ [SHIFT K_N] > "ŋ"
++ [RALT K_N] > "ɲ"
++ [SHIFT RALT K_N] > "ɳ"
+
+any(cycle_n_2) + [K_HYPHEN] > index(cycle_n, 1)
+any(cycle_n) + [K_EQUAL] > index(cycle_n_2, 1)
+any(cycle_n_2) + [K_oE2] > index(cycle_n, 1)
+any(cycle_n) + [SHIFT K_oE2] > index(cycle_n_2, 1)
+
+c Key O
+
+store(cycle_o) "oøɔʌœɶ"
+store(cycle_o_2) "øɔʌœɶo"
+
++ [K_O] > "o"
++ [SHIFT K_O] > "ø"
++ [RALT K_O] > "ɔ"
++ [SHIFT RALT K_O] > "ʌ"
+
+any(cycle_o_2) + [K_HYPHEN] > index(cycle_o, 1)
+any(cycle_o) + [K_EQUAL] > index(cycle_o_2, 1)
+any(cycle_o_2) + [K_oE2] > index(cycle_o, 1)
+any(cycle_o) + [SHIFT K_oE2] > index(cycle_o_2, 1)
+
+c Key P
+
+store(cycle_p) "pɺ𝼈ɽ𝼁𝼇"
+store(cycle_p_2) "ɺ𝼈ɽ𝼁𝼇p"
+
++ [K_P] > "p"
++ [SHIFT K_P] > "ɺ"
++ [RALT K_P] > "𝼈"
++ [SHIFT RALT K_P] > "ɽ"
+
+any(cycle_p_2) + [K_HYPHEN] > index(cycle_p, 1)
+any(cycle_p) + [K_EQUAL] > index(cycle_p_2, 1)
+any(cycle_p_2) + [K_oE2] > index(cycle_p, 1)
+any(cycle_p) + [SHIFT K_oE2] > index(cycle_p_2, 1)
+
+c Key Q
+
+store(cycle_q) "qʔʕʡʢꞯ"
+store(cycle_q_2) "ʔʕʡʢꞯq"
+
++ [K_Q] > "q"
++ [SHIFT K_Q] > "ʔ"
++ [RALT K_Q] > "ʕ"
++ [SHIFT RALT K_Q] > "ʡ"
+
+any(cycle_q_2) + [K_HYPHEN] > index(cycle_q, 1)
+any(cycle_q) + [K_EQUAL] > index(cycle_q_2, 1)
+any(cycle_q_2) + [K_oE2] > index(cycle_q, 1)
+any(cycle_q) + [SHIFT K_oE2] > index(cycle_q_2, 1)
+
+c Key R
+
+store(cycle_r) "rɾʁɹʀɻ"
+store(cycle_r_2) "ɾʁɹʀɻr"
+
++ [K_R] > "r"
++ [SHIFT K_R] > "ɾ"
++ [RALT K_R] > "ʁ"
++ [SHIFT RALT K_R] > "ɹ"
+
+any(cycle_r_2) + [K_HYPHEN] > index(cycle_r, 1)
+any(cycle_r) + [K_EQUAL] > index(cycle_r_2, 1)
+any(cycle_r_2) + [K_oE2] > index(cycle_r, 1)
+any(cycle_r) + [SHIFT K_oE2] > index(cycle_r_2, 1)
+
+c Key S
+
+store(cycle_s) "sʃʂɕʪ"
+store(cycle_s_2) "ʃʂɕʪs"
+
++ [K_S] > "s"
++ [SHIFT K_S] > "ʃ"
++ [RALT K_S] > "ʂ"
++ [SHIFT RALT K_S] > "ɕ"
+
+any(cycle_s_2) + [K_HYPHEN] > index(cycle_s, 1)
+any(cycle_s) + [K_EQUAL] > index(cycle_s_2, 1)
+any(cycle_s_2) + [K_oE2] > index(cycle_s, 1)
+any(cycle_s) + [SHIFT K_oE2] > index(cycle_s_2, 1)
+
+c Key T
+
+store(cycle_t) "tθʈ"
+store(cycle_t_2) "θʈt"
+
++ [K_T] > "t"
++ [SHIFT K_T] > "θ"
++ [RALT K_T] > "ʈ"
+
+any(cycle_t_2) + [K_HYPHEN] > index(cycle_t, 1)
+any(cycle_t) + [K_EQUAL] > index(cycle_t_2, 1)
+any(cycle_t_2) + [K_oE2] > index(cycle_t, 1)
+any(cycle_t) + [SHIFT K_oE2] > index(cycle_t_2, 1)
+
+c Key U
+
+store(cycle_u) "uɯʊʉ"
+store(cycle_u_2) "ɯʊʉu"
+
++ [K_U] > "u"
++ [SHIFT K_U] > "ɯ"
++ [RALT K_U] > "ʊ"
++ [SHIFT RALT K_U] > "ʉ"
+
+any(cycle_u_2) + [K_HYPHEN] > index(cycle_u, 1)
+any(cycle_u) + [K_EQUAL] > index(cycle_u_2, 1)
+any(cycle_u_2) + [K_oE2] > index(cycle_u, 1)
+any(cycle_u) + [SHIFT K_oE2] > index(cycle_u_2, 1)
+
+c Key V
+
+store(cycle_v) "vʋⱱ"
+store(cycle_v_2) "ʋⱱv"
+
++ [K_V] > "v"
++ [SHIFT K_V] > "ʋ"
++ [RALT K_V] > "ⱱ"
+
+any(cycle_v_2) + [K_HYPHEN] > index(cycle_v, 1)
+any(cycle_v) + [K_EQUAL] > index(cycle_v_2, 1)
+any(cycle_v_2) + [K_oE2] > index(cycle_v, 1)
+any(cycle_v) + [SHIFT K_oE2] > index(cycle_v_2, 1)
+
+c Key W
+
+store(cycle_w) "wɰɥʬʭ"
+store(cycle_w_2) "ɰɥʬʭw"
+
++ [K_W] > "w"
++ [SHIFT K_W] > "ɰ"
++ [RALT K_W] > "ɥ"
+
+any(cycle_w_2) + [K_HYPHEN] > index(cycle_w, 1)
+any(cycle_w) + [K_EQUAL] > index(cycle_w_2, 1)
+any(cycle_w_2) + [K_oE2] > index(cycle_w, 1)
+any(cycle_w) + [SHIFT K_oE2] > index(cycle_w_2, 1)
+
+c Key X
+
+store(cycle_x) "xçχ"
+store(cycle_x_2) "çχx"
+
++ [K_X] > "x"
++ [SHIFT K_X] > "ç"
++ [RALT K_X] > "χ"
+
+any(cycle_x_2) + [K_HYPHEN] > index(cycle_x, 1)
+any(cycle_x) + [K_EQUAL] > index(cycle_x_2, 1)
+any(cycle_x_2) + [K_oE2] > index(cycle_x, 1)
+any(cycle_x) + [SHIFT K_oE2] > index(cycle_x_2, 1)
+
+c Key Y
+
+store(cycle_y) "yʏɘɵ"
+store(cycle_y_2) "ʏɘɵy"
+
++ [K_Y] > "y"
++ [SHIFT K_Y] > "ʏ"
++ [RALT K_Y] > "ɘ"
++ [SHIFT RALT K_Y] > "ɵ"
+
+any(cycle_y_2) + [K_HYPHEN] > index(cycle_y, 1)
+any(cycle_y) + [K_EQUAL] > index(cycle_y_2, 1)
+any(cycle_y_2) + [K_oE2] > index(cycle_y, 1)
+any(cycle_y) + [SHIFT K_oE2] > index(cycle_y_2, 1)
+
+c Key Z
+
+store(cycle_z) "zʒʐʑʫ"
+store(cycle_z_2) "ʒʐʑʫz"
+
++ [K_Z] > "z"
++ [SHIFT K_Z] > "ʒ"
++ [RALT K_Z] > "ʐ"
++ [SHIFT RALT K_Z] > "ʑ"
+
+any(cycle_z_2) + [K_HYPHEN] > index(cycle_z, 1)
+any(cycle_z) + [K_EQUAL] > index(cycle_z_2, 1)
+any(cycle_z_2) + [K_oE2] > index(cycle_z, 1)
+any(cycle_z) + [SHIFT K_oE2] > index(cycle_z_2, 1)
+
+c Cycle keys
+
++ [K_oE2] > "<"
++ [SHIFT K_oE2] > ">"
++ [RALT K_oE2] > "<"
++ [SHIFT RALT K_oE2] > ">"
+
+c Superindex key
+
+"h" + [K_BKQUOTE] > "ʰ"
+"ʰ" + [K_BKQUOTE] > "h"
+
+"n" + [K_BKQUOTE] > "ⁿ"
+"ⁿ" + [K_BKQUOTE] > "n"
+
+"θ" + [K_BKQUOTE] > "ᶿ"
+"ᶿ" + [K_BKQUOTE] > "θ"
+
+"ə" + [K_BKQUOTE] > "ᵊ"
+"ᵊ" + [K_BKQUOTE] > "ə"
+
+"l" + [K_BKQUOTE] > "ˡ"
+"ˡ" + [K_BKQUOTE] > "l"
+
+"x" + [K_BKQUOTE] > "ˣ"
+"ˣ" + [K_BKQUOTE] > "x"
+
+"w" + [K_BKQUOTE] > "ʷ"
+"ʷ" + [K_BKQUOTE] > "w"
+
+"ɣ" + [K_BKQUOTE] > "ˠ"
+"ˠ" + [K_BKQUOTE] > "ɣ"
+
+"ʕ" + [K_BKQUOTE] > "ˤ"
+"ˤ" + [K_BKQUOTE] > "ʕ"
+
+"j" + [K_BKQUOTE] > "ʲ"
+"ʲ" + [K_BKQUOTE] > "j"
+
+"i" + [K_BKQUOTE] > "ꜞ"
+"ꜞ" + [K_BKQUOTE] > "i"
+
+"ʪ" + [K_BKQUOTE] > "𐞙"
+"𐞙" + [K_BKQUOTE] > "ʪ"
+
+"ʫ" + [K_BKQUOTE] > "𐞚"
+"𐞚" + [K_BKQUOTE] > "ʫ"
+
+"ꞎ" + [K_BKQUOTE] > "𐞝"
+"𐞝" + [K_BKQUOTE] > "ꞎ"
+
+"𝼅" + [K_BKQUOTE] > "𐞟"
+"𐞟" + [K_BKQUOTE] > "𝼅"
+
+"𝼆" + [K_BKQUOTE] > "𐞡"
+"𐞡" + [K_BKQUOTE] > "𝼆"
+
+"𝼄" + [K_BKQUOTE] > "𐞜"
+"𐞜" + [K_BKQUOTE] > "𝼄"
+
+"ʩ" + [K_BKQUOTE] > "𐞐"
+"𐞐" + [K_BKQUOTE] > "ʩ"
+
+"𝼀" + [K_BKQUOTE] > "𐞐𐞪"
+"𐞐𐞪" + [K_BKQUOTE] > "𝼀"
+
+c Diacritics 1
+
+store(cycle_dia1) U+0303 U+02DE U+0318 U+0319 U+0339 U+031C c "̃˞̘̙̹̜"
+store(cycle_dia1_2) U+02DE U+0318 U+0319 U+0339 U+031C U+0303 c "˞̘̙̹̜̃"
+
++ [K_COLON] > U+0303
++ [SHIFT K_COLON] > U+02DE
++ [RALT K_COLON] > U+0318
++ [SHIFT RALT K_COLON] > U+0319
+
+any(cycle_dia1_2) + [K_HYPHEN] > index(cycle_dia1, 1)
+any(cycle_dia1) + [K_EQUAL] > index(cycle_dia1_2, 1)
+any(cycle_dia1_2) + [K_oE2] > index(cycle_dia1, 1)
+any(cycle_dia1) + [SHIFT K_oE2] > index(cycle_dia1_2, 1)
+
+c Comma (stress)
+
+store(cycle_comma) "ˈˌ"
+store(cycle_comma_2) "ˌˈ"
+
++ [K_COMMA] > "ˈ"
++ [SHIFT K_COMMA] > "ˌ"
+
+any(cycle_comma_2) + [K_HYPHEN] > index(cycle_comma, 1)
+any(cycle_comma) + [K_EQUAL] > index(cycle_comma_2, 1)
+any(cycle_comma_2) + [K_oE2] > index(cycle_comma, 1)
+any(cycle_comma) + [SHIFT K_oE2] > index(cycle_comma_2, 1)
+
+c Period
+
+store(cycle_period) ".ː" U+0306 "ˑ"
+store(cycle_period_2) "ː" U+0306 "ˑ."
+
++ [K_PERIOD] > "."
++ [SHIFT K_PERIOD] > "ː"
++ [RALT K_PERIOD] > U+0306
++ [SHIFT RALT K_PERIOD] > "ˑ"
+
+any(cycle_period_2) + [K_HYPHEN] > index(cycle_period, 1)
+any(cycle_period) + [K_EQUAL] > index(cycle_period_2, 1)
+any(cycle_period_2) + [K_oE2] > index(cycle_period, 1)
+any(cycle_period) + [SHIFT K_oE2] > index(cycle_period_2, 1)
+
+c Slash
+
+store(cycle_slash) "-‿" U+0361 U+035C
+store(cycle_slash_2) "‿" U+0361 U+035C "-"
+
++ [K_SLASH] > "-"
++ [SHIFT K_SLASH] > "‿"
++ [RALT K_SLASH] > U+0361
++ [SHIFT RALT K_SLASH] > U+035C
+
+any(cycle_slash_2) + [K_HYPHEN] > index(cycle_slash, 1)
+any(cycle_slash) + [K_EQUAL] > index(cycle_slash_2, 1)
+any(cycle_slash_2) + [K_oE2] > index(cycle_slash, 1)
+any(cycle_slash) + [SHIFT K_oE2] > index(cycle_slash_2, 1)
+
+c Regular keys
+
++ [SHIFT K_1] > "!"
++ [RALT K_1] > "|"
++ [SHIFT RALT K_1] > "‖"
+
++ [SHIFT K_2] > "@"
++ [RALT K_2] > U+0022
++ [SHIFT RALT K_2] > "·"
+
++ [SHIFT K_3] > "#"
+
++ [SHIFT K_4] > "$"
++ [RALT K_4] > "~"
+
++ [SHIFT K_5] > "%"
++ [RALT K_5] > "ꜜ"
++ [SHIFT RALT K_5] > "↗︎"
+
++ [SHIFT K_6] > "&"
++ [RALT K_6] > "ꜛ"
++ [SHIFT RALT K_6] > "↘︎"
+
++ [SHIFT K_7] > "/"
++ [RALT K_7] > "|"
++ [SHIFT RALT K_7] > "\"
+
++ [SHIFT K_8] > "("
++ [RALT K_8] > "["
++ [SHIFT RALT K_8] > "{"
+
++ [SHIFT K_9] > ")"
++ [RALT K_9] > "]"
++ [SHIFT RALT K_9] > "}"
+
++ [SHIFT K_0] > "="
++ [RALT K_0] > "¿"
++ [SHIFT RALT K_0] > "¡"
